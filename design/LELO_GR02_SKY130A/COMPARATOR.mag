@@ -568,5 +568,4 @@ port 1 nsew power bidirectional
 flabel metal1 s 12799 19873 12991 19953 0 FreeSans 400 0 0 0 VOUT
 port 6 nsew signal bidirectional
 << properties >>
-string FIXED_BBOX -96 0 4472 21520
 << end >>

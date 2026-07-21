@@ -391,5 +391,4 @@ port 4 nsew ground bidirectional
 flabel metal1 s 9905 34310 9969 34390 0 FreeSans 400 0 0 0 PWRUP_N_1V8
 port 3 nsew signal bidirectional
 << properties >>
-string FIXED_BBOX 0 0 12223 35680
 << end >>
