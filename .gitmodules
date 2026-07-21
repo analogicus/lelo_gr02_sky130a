@@ -1,0 +1,3 @@
+[submodule "tapeout"]
+	path = tapeout
+	url = git@github.com:wulffern/lelo-tt-gr02-2026.git

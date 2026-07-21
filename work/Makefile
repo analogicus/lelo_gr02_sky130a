@@ -15,7 +15,8 @@ LIB=LELO_GR02_SKY130A
 #CELL=BANDGAP_OPAMP
 #CELL=BANDGAP
 #CELL=BANDGAP_DIODE
-CELL=LELO_GR02
+#CELL=LELO_GR02
+CELL=tt_um_lelo_gr02_analogicus
 
 #- Provide cells you want to check for the lvsall drcall commands
 #CELLS = BANDGAP
